@@ -1,0 +1,25 @@
+<!-- <h2>Frequently Asked Questions</h2>
+
+<div *ngIf="faqs.length === 0">
+  No FAQs available.
+</div>
+
+
+
+<div *ngFor="let faq of faqs[0]; let i = index" style="margin-bottom: 10px; border-bottom: 1px solid #ccc; padding-bottom: 5px;">
+  <p (click)="toggleAnswer(i)" style="cursor: pointer;">
+    <strong>Q:</strong> {{ faq.question }}
+  </p>
+  <p *ngIf="expandedIndex === i"><strong>A:</strong> {{ faq.answer }}</p>
+</div> -->
+
+<div class="faq-container">
+  <h2>Frequently Asked Questions</h2>
+  <div *ngIf="faqs.length === 0">
+    No FAQs available.
+  </div>
+  <div *ngFor="let faq of faqs[0]; let i = index" class="faq-item">
+    <p class="faq-question" (click)="toggleAnswer(i)"><strong>Q:</strong> {{ faq.question }}</p>
+    <p *ngIf="expandedIndex === i" class="faq-answer"><strong>A:</strong> {{ faq.answer }}</p>
+  </div>
+</div>
